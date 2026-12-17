@@ -1,2 +1,2 @@
-# caesar_cipher
+# small python projects
 a caesar cipher written in python
